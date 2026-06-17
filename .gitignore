@@ -1,0 +1,20 @@
+# Node dependencies
+node_modules/
+
+# Compiled outputs
+dist/
+build/
+
+# Local environment variables
+.env
+.env.local
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
