@@ -32,7 +32,7 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
             range: new monaco.Range(activeLine, 1, activeLine, 1),
             options: {
               isWholeLine: true,
-              className: 'bg-[rgba(143,153,137,0.15)] border-l-4 border-[#8fa382]',
+              className: 'bg-[rgba(143,153,137,0.18)] border-l-4 border-[#526649]',
             },
           },
         ]
@@ -63,7 +63,7 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
 
   return (
     <div className="w-full h-full glass-panel overflow-hidden relative flex flex-col">
-      <div className="px-4 py-3 border-b border-[var(--border-color)] bg-[rgba(30,30,26,0.3)] flex items-center justify-between">
+      <div className="px-4 py-3 border-b border-[var(--border-color)] bg-[rgba(143,153,137,0.05)] flex items-center justify-between">
         <span className="text-sm font-semibold tracking-wide text-[var(--color-sage)] uppercase">
           Source Editor
         </span>
@@ -72,7 +72,7 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
         <Editor
           height="100%"
           language={language}
-          theme="vs-dark"
+          theme="light"
           value={code}
           onChange={(val) => onChange(val || '')}
           onMount={handleEditorDidMount}

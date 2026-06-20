@@ -8,14 +8,14 @@ export default {
     extend: {
       colors: {
         earth: {
-          bg: '#121210',
-          panel: '#1e1e1a',
-          border: 'rgba(143, 153, 137, 0.15)',
-          sage: '#8fa382',
-          terracotta: '#c87d55',
-          amber: '#dcb865',
-          textMain: '#f5f5f0',
-          textMuted: '#a3a89e'
+          bg: '#faf9f5',
+          panel: '#ffffff',
+          border: 'rgba(143, 153, 137, 0.25)',
+          sage: '#526649',
+          terracotta: '#a65328',
+          amber: '#9e7b1b',
+          textMain: '#2c2a26',
+          textMuted: '#78756e'
         }
       }
     },
